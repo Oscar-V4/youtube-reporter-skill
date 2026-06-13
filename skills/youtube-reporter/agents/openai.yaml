@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Reporter"
+  short_description: "Extract grounded YouTube digests for agents"
+  default_prompt: "Use $youtube-reporter to turn this YouTube URL into a source-grounded report."
